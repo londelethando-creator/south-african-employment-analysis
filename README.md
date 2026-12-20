@@ -1,7 +1,7 @@
 # South African Employment and Unemployment Analysis – Q2 2026
 
 **Author:** Londele Gobingca  
-**Field:** Data Science  
+**Field:** Data Science 
 **Tools:** Python, Pandas, NumPy, Matplotlib and Google Colab
 
 ## 1. Project Overview
