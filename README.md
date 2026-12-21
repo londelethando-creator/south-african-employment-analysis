@@ -121,3 +121,6 @@ The project also demonstrates practical data science skills, including data prep
 ### Unemployment by Gender
 
 ![Unemployment by Gender](unemployment-by-gender.png)
+### Unemployment by Province
+
+![Unemployment by Province](unemployment-by-province.png)
