@@ -112,9 +112,6 @@ The project also demonstrates practical data science skills, including data prep
 - Interpretation of findings
 ## Project Visualisations
 
-### Unemployment by Age Group
-
-![Unemployment by Age Group](unemployment-by-age-group.png)
 ## Project Visualisations
 
 ### Unemployment by Age Group
