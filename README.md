@@ -110,3 +110,8 @@ The project also demonstrates practical data science skills, including data prep
 - Data visualisation
 - Analytical thinking
 - Interpretation of findings
+## Project Visualisations
+
+### Unemployment by Age Group
+
+![Unemployment by Age Group](unemployment-by-age-group.png)
